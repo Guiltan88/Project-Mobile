@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Legacy splash palette: intentionally preserved to keep the splash screen unchanged. -->
+    <color name="pk_primary">#166534</color>
+    <color name="pk_secondary">#22A65A</color>
+    <color name="pk_accent">#A3E635</color>
+    <color name="pk_soft_green">#DDF1DF</color>
+    <color name="pk_background">#F7F9F5</color>
+    <color name="pk_surface">#FFFFFF</color>
+    <color name="pk_text_primary">#17211B</color>
+    <color name="pk_text_secondary">#64748B</color>
+    <color name="pk_warning">#F59E0B</color>
+    <color name="pk_danger">#DC2626</color>
+    <color name="pk_outline">#E2E8E2</color>
+
+    <!-- Phase 02 refreshed visual system: fresh green, warm neutral, crisp contrast. -->
+    <color name="ui_primary">#118A4E</color>
+    <color name="ui_primary_dark">#087641</color>
+    <color name="ui_secondary">#36C875</color>
+    <color name="ui_accent">#C9F36A</color>
+    <color name="ui_background">#F5F8F5</color>
+    <color name="ui_surface">#FFFFFF</color>
+    <color name="ui_surface_soft">#F9FCF9</color>
+    <color name="ui_field">#F8FBF8</color>
+    <color name="ui_text_primary">#17251D</color>
+    <color name="ui_text_secondary">#68796F</color>
+    <color name="ui_outline">#E3ECE5</color>
+    <color name="ui_on_hero">#FFFFFF</color>
+    <color name="ui_on_hero_muted">#E4F5EA</color>
+    <color name="ui_hero_pill">#2B9A61</color>
+    <color name="ui_soft_green">#E8F7ED</color>
+    <color name="ui_success">#16864C</color>
+
+    <!-- Phase 03 dashboard: calm, minimal green visual system. -->
+    <color name="dash_background">#F6F8F6</color>
+    <color name="dash_surface">#FFFFFF</color>
+    <color name="dash_primary">#16845A</color>
+    <color name="dash_primary_dark">#145B40</color>
+    <color name="dash_tint">#EAF4ED</color>
+    <color name="dash_indicator">#DCEFE3</color>
+    <color name="dash_field">#EFF4F0</color>
+    <color name="dash_text">#192820</color>
+    <color name="dash_muted">#6F7D74</color>
+    <color name="dash_line">#E3EBE5</color>
+    <color name="dash_chip_unselected">#EAF2EC</color>
+    <color name="dash_chip_selected">#16845A</color>
+    <color name="dash_chip_text">#52645A</color>
+    <color name="dash_chip_text_selected">#FFFFFF</color>
+    <color name="dash_status_waiting">#FFF4D8</color>
+    <color name="dash_status_waiting_text">#8A6417</color>
+    <color name="dash_status_done">#E6F4EA</color>
+    <color name="dash_status_done_text">#176B45</color>
+    <color name="dash_status_error">#FCEBE9</color>
+    <color name="dash_status_error_text">#A33A32</color>
+
+    <color name="dash_hero_text">#FFFFFF</color>
+    <color name="dash_hero_muted">#DCEFE4</color>
+</resources>

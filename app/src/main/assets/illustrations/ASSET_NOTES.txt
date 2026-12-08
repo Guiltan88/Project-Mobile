@@ -1,0 +1,4 @@
+PilahKita Phase 02 illustration assets
+The PNG files in this folder are raster exports of the project original flat vector illustrations.
+The Android app uses the matching WebP files from res/drawable-nodpi for compact bundled resources.
+No remote illustration download is required. Splash screen assets are unchanged.

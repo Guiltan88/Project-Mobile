@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PilahKita</string>
+    <string name="app_tagline">Pilah. Setor. Jadi Manfaat.</string>
+    <string name="logo_description">Logo PilahKita</string>
+
+    <string name="tutorial_skip">Lewati</string>
+    <string name="tutorial_next">Lanjutkan</string>
+    <string name="tutorial_start">Mulai Sekarang</string>
+    <string name="tutorial_1_title">Kenali Sampahmu</string>
+    <string name="tutorial_1_description">Kenali jenis sampah yang bisa didaur ulang.</string>
+    <string name="tutorial_2_title">Pilah dengan Benar</string>
+    <string name="tutorial_2_description">Pisahkan sampah sesuai jenis materialnya.</string>
+    <string name="tutorial_3_title">Setor dan Beri Manfaat</string>
+    <string name="tutorial_3_description">Temukan mitra untuk setor atau jemput sampah.</string>
+
+    <string name="login_title">Selamat datang kembali</string>
+    <string name="email_label">Alamat email</string>
+    <string name="password_label">Kata sandi</string>
+    <string name="login_button">Masuk</string>
+    <string name="forgot_password">Lupa kata sandi?</string>
+    <string name="no_account">Belum punya akun?</string>
+    <string name="register_link">Daftar sekarang</string>
+    <string name="or_continue">atau</string>
+
+    <string name="register_title">Buat akun PilahKita</string>
+    <string name="full_name_label">Nama lengkap</string>
+    <string name="phone_label">Nomor telepon</string>
+    <string name="confirm_password_label">Konfirmasi kata sandi</string>
+    <string name="terms_text">Saya menyetujui ketentuan penggunaan dan kebijakan privasi.</string>
+    <string name="register_button">Buat Akun</string>
+    <string name="have_account">Sudah punya akun?</string>
+    <string name="login_link">Masuk</string>
+
+    <string name="forgot_title">Atur ulang kata sandi</string>
+    <string name="send_reset_link">Kirim tautan pemulihan</string>
+
+    <string name="main_phase_title">Halo, akunmu siap digunakan</string>
+    <string name="main_phase_subtitle">Kamu berhasil masuk. Terima kasih sudah ikut menjaga lingkungan bersama PilahKita.</string>
+    <string name="logout_button">Keluar</string>
+
+    <string name="logo_content_description">Logo PilahKita</string>
+    <string name="onboarding_illustration">Ilustrasi pengenalan PilahKita</string>
+    <string name="error_email_invalid">Masukkan alamat email yang valid.</string>
+    <string name="error_password_required">Kata sandi wajib diisi.</string>
+    <string name="error_name_required">Masukkan nama lengkap minimal 2 karakter.</string>
+    <string name="error_phone_invalid">Masukkan nomor telepon yang valid.</string>
+    <string name="error_password_minimum">Kata sandi minimal 8 karakter.</string>
+    <string name="error_password_mismatch">Konfirmasi kata sandi tidak sama.</string>
+    <string name="error_terms_required">Setujui ketentuan penggunaan terlebih dahulu.</string>
+</resources>

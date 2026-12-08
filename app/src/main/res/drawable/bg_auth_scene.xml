@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="#0A5A49"
+                android:centerColor="#128565"
+                android:endColor="#39B27C" />
+        </shape>
+    </item>
+
+    <item
+        android:gravity="top|end"
+        android:drawable="@drawable/bg_auth_blob_top" />
+
+    <item
+        android:gravity="bottom|start"
+        android:drawable="@drawable/bg_auth_blob_bottom" />
+</layer-list>

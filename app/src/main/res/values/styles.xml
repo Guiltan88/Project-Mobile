@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.PilahKita.Toolbar" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/poppins_semibold</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/dash_text</item>
+    </style>
+
+    <style name="TextAppearance.PilahKita.Tab" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter_18pt_medium</item>
+        <item name="android:fontFamily">@font/inter_18pt_medium</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="TextAppearance.PilahKita.BottomNav" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/inter_18pt_medium</item>
+        <item name="android:fontFamily">@font/inter_18pt_medium</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+</resources>

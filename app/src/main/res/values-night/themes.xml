@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The Phase 02 screens intentionally stay light until a complete dark theme is designed. -->
+    <style name="Base.Theme.PilahKita" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ui_primary</item>
+        <item name="colorOnPrimary">@color/ui_surface</item>
+        <item name="colorSecondary">@color/ui_secondary</item>
+        <item name="colorOnSecondary">@color/ui_text_primary</item>
+        <item name="android:colorAccent">@color/ui_secondary</item>
+        <item name="android:statusBarColor">@color/ui_background</item>
+        <item name="android:navigationBarColor">@color/ui_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/pk_background</item>
+    </style>
+    <style name="Theme.PilahKita" parent="Base.Theme.PilahKita" />
+</resources>

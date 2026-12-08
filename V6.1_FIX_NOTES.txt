@@ -1,0 +1,14 @@
+PILAHKITA V6.1 — NAVIGATION & FORM CRASH FIX
+
+Changes:
+1. Replaced Material BottomNavigationView with a native horizontal LinearLayout navigation bar.
+   - Five fixed destinations are built as visible icon + label items.
+   - Selection state updates icon/label tint and selected background.
+   - Selection state is kept in MainActivity.currentTab.
+   - Quick actions and saved-guides navigation update the same selection state.
+2. Fixed SetorFragment.createField(): TextInputLayout now receives LinearLayout.LayoutParams for its TextInputEditText child.
+   This addresses the ClassCastException reported at SetorFragment.kt:306.
+3. Simplified bottom navigation background drawable so it no longer adds drawable padding.
+
+Logcat note:
+The MapLibre EGL errors are separate from the Setor form ClassCastException. They indicate the active renderer cannot select a matching EGL configuration on the current runtime/emulator. The form crash fix does not depend on MapLibre. If the map remains blank, check the AVD Graphics/OpenGL ES configuration or test on a physical device; do not treat these EGL messages as the cause of the TextInputLayout crash.

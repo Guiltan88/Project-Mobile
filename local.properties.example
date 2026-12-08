@@ -1,0 +1,6 @@
+# Salin dua baris Supabase ini ke local.properties.
+# Pertahankan baris sdk.dir yang sudah dibuat Android Studio.
+# Publishable key memang dirancang untuk aplikasi client.
+# Jangan pernah menggunakan Supabase secret key / service_role di Android.
+supabase.url=https://opdpewlwvzorbbmumwvh.supabase.co
+supabase.publishableKey=sb_publishable_V4NKQgod8vrFaYq2l0UV_A_6zNGOov0
